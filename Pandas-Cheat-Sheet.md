@@ -30,6 +30,7 @@ df = df.filter(['price'])
 ```
 
 
++ https://pandas.pydata.org/pandas-docs/stable/getting_started/basics.html
 Function	|Description
 ---|---
 count	|Number of non-NA observations
