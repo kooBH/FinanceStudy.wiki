@@ -26,7 +26,7 @@ df = df.filter(['price'])
          'col2'  : 'min',
          'col3'  : 'mean',
         }
-    df = df.resample ('D' ).apply(logic_tick)
+    df = df.resample ('D' ).apply(logic_rule)
 ```
 
 
